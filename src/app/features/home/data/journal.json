@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026-conference-amir-saki-topologie-inference-causale",
+    "date": "2026-12",
+    "category": { "en": "Student Association", "fr": "Vie associative" },
+    "description": {
+      "en": "Helped organize an AMI guest talk on topology and causal inference, given by Amir Saki, postdoctoral researcher in AI and causal inference at the Université du Québec à Trois-Rivières (UQTR). The talk introduced topology and persistent homology, and showed how they can help measure causal effects and identify causal relationships.",
+      "fr": "Participation à l'organisation d'une conférence-invité de l'AMI, sur la topologie et l'inférence causale, animée par Amir Saki, chercheur postdoctoral en intelligence artificielle et en inférence causale à l'Université du Québec à Trois-Rivières (UQTR). La conférence a présenté la topologie et l'homologie persistante, et montré comment elles peuvent aider à mesurer des effets causaux et à identifier des relations causales."
+    }
+  },
+  {
+    "id": "2026-conference-mila-gouvernance-ia",
+    "date": "2026-12",
+    "category": { "en": "Conferences", "fr": "Conférences" },
+    "description": {
+      "en": "Attended online Mila - Quebec AI Institute's Community of Practice session \"AI Governance: Evaluation, Architecture and Oversight\", which explored how to evaluate, design and oversee increasingly autonomous AI systems, with a focus on agentic AI.",
+      "fr": "Participation en ligne à la Communauté de pratique de Mila - Institut québécois d'intelligence artificielle, sur le thème « Gouvernance de l'IA : évaluation, architecture et supervision ». La rencontre a abordé l'évaluation, la conception et la supervision de systèmes d'IA de plus en plus autonomes, en particulier l'IA agentique."
+    }
+  },
+  {
     "id": "2026-benevolat-jeux-education",
     "date": "2026-05",
     "category": { "en": "Involvement", "fr": "Implication" },
