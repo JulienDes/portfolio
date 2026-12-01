@@ -1,5 +1,14 @@
 [
   {
+    "id": "2026-ami-representant-cycles-superieurs",
+    "date": "2026-09",
+    "category": { "en": "Student Association", "fr": "Vie associative" },
+    "description": {
+      "en": "Began a third term with AMI as Graduate Studies Representative.",
+      "fr": "Début d'un troisième mandat au sein de l'AMI à titre de représentant des cycles supérieurs."
+    }
+  },
+  {
     "id": "2026-conference-amir-saki-topologie-inference-causale",
     "date": "2026-12",
     "category": { "en": "Student Association", "fr": "Vie associative" },
